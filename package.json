@@ -1,0 +1,15 @@
+{
+  "name": "flowforge-cli",
+  "version": "1.0.0",
+  "description": "Modern Developer Workflow Automation & Scaffolding CLI Engine",
+  "type": "module",
+  "bin": {
+    "flowforge": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["developer-tools", "automation", "cli", "nodejs"],
+  "author": "Suman Mehta",
+  "license": "MIT"
+}
